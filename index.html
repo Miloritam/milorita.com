@@ -3,6 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics 4 (only on milorita.com, not on localhost) -->
+<script>
+(function () {
+  var h = location.hostname;
+  if (h !== 'milorita.com' && h !== 'www.milorita.com') return;
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=G-J0MZNDBEN8';
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', 'G-J0MZNDBEN8');
+})();
+</script>
 <title>About — Marharyta Milovanova</title>
 <meta name="claude:search" content="A dark, minimal About and CV page for a product designer’s portfolio: a side menu, a CV list of roles and years, a portrait card and contact links. Moving the cursor ripples a water surface behind the content, a click drops a ripple, and the sun icon switches theme with a circular wave. Similar to a personal resume site.">
 
